@@ -1,8 +1,11 @@
 
 basic board info: http://wiki.stm32duino.com/index.php?title=Blue_Pill
+![](http://wiki.stm32duino.com/images/1/19/STM32_Blue_Pill_top.jpg)
 
 software to use:
-### arduino IDE (1.8.5) - to compile with high level libraries and upload
+### arduino IDE (1.8.5)
+to compile with high level libraries and upload
+
 let arduino download board specific files: http://wiki.stm32duino.com/index.php?title=Boards_Manager_package
 
 put this url in arduino ide: http://dan.drown.org/stm32duino/package_STM32duino_index.json
