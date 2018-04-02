@@ -1,3 +1,6 @@
+# notes on using bluepill board with STM32F103C8
+
+
 
 basic board info: http://wiki.stm32duino.com/index.php?title=Blue_Pill
 ![](http://wiki.stm32duino.com/images/1/19/STM32_Blue_Pill_top.jpg)
@@ -29,3 +32,11 @@ gdb - download gcc-arm-none-eabi
 arm-none-eabi-gdb lis.ino.elf
 >target remote localhost:3333
 ```
+
+### opencm3 + gcc-arm-none-eabi toolchain
+- download and extract gcc-arm-none-eabi
+- add gcc-arm-none-eabi/bin to your $PATH
+- clone https://github.com/libopencm3/libopencm3
+- compile libopencm3 (just start make)
+- you can start from this: https://github.com/tom-code/bluepill/tree/master/opencm3-blink
+
