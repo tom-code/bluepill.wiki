@@ -4,7 +4,7 @@ basic board info: http://wiki.stm32duino.com/index.php?title=Blue_Pill
 
 software to use:
 ### arduino IDE (1.8.5)
-to compile with high level libraries and upload
+arduino ide can be used to develop high level code using arduino libraries. compiled result can be also uploaded to board from ide.
 
 let arduino download board specific files: http://wiki.stm32duino.com/index.php?title=Boards_Manager_package
 
